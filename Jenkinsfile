@@ -62,7 +62,7 @@ pipeline {
         always {
             junit allowEmptyResults: true, testResults: '**/target/surefire-reports/*.xml'
             recordCoverage tools: [[parser: 'JACOCO', pattern: '**/target/site/jacoco/jacoco.xml']]
-            allure includeProperties: false, jdk: '', results: [[path: 'target/allure-results']]
+            allure commandline: 'Allure', includeProperties: false, jdk: '', results: [[path: 'target/allure-results']]
         }
         cleanup {
             cleanWs()
