@@ -1,4 +1,4 @@
-﻿package kz.atu.app;
+package kz.atu.app;
 
 import io.qameta.allure.*;
 import org.junit.jupiter.api.*;
