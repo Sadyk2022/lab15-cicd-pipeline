@@ -1,4 +1,4 @@
-﻿package kz.atu.app;
+package kz.atu.app;
 
 public class OrderCalculator {
 
